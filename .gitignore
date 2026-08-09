@@ -1,0 +1,4 @@
+.env/
+.idea/
+# ignore large video files but keep the required demo link file (spec §7)
+outputs/*
